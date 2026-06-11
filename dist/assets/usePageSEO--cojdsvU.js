@@ -1,0 +1,1 @@
+import{a as s}from"./redux-CXrVjZUO.js";import{u}from"./i18n-DZIY0BBY.js";function n(e){const{t}=u();s.useEffect(()=>{document.title=t(`seo.${e}.title`,{defaultValue:t("seo.default.title")});const o=document.querySelector('meta[name="description"]');o&&o.setAttribute("content",t(`seo.${e}.description`,{defaultValue:t("seo.default.description")}))},[e,t])}export{n as u};
