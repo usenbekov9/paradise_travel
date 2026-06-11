@@ -1,0 +1,1113 @@
+{
+  "brand": {
+    "name": "Paradise Travel Kyrgyzstan",
+    "shortName": "Paradise Travel",
+    "slogan": "Discover the Heart of Central Asia",
+    "tagline": "The Jewel of Central Asia"
+  },
+  "nav": {
+    "home": "Home",
+    "tours": "Tours",
+    "about": "About",
+    "contact": "Contact",
+    "favorites": "Favorites",
+    "bookTour": "Book a Tour",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "hero": {
+    "badge": "The Jewel of Central Asia",
+    "title": "Discover the Heart of",
+    "titleHighlight": "Central Asia",
+    "subtitle": "From the crystal-clear shores of Issyk-Kul to the nomadic yurt camps of Son-Kul — embark on an unforgettable journey through pristine mountain wilderness.",
+    "ctaPrimary": "Browse Tours",
+    "ctaSecondary": "Learn More",
+    "rating": "4.9"
+  },
+  "common": {
+    "all": "All",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Try again",
+    "reviews": "reviews",
+    "perPerson": "per person",
+    "search": "Search tours...",
+    "noResults": "No tours found",
+    "showing": "Showing",
+    "tours": "tours",
+    "aboutTour": "About this tour",
+    "whatsIncluded": "What's included",
+    "photoGallery": "Photo gallery",
+    "pricePerPerson": "Price per person",
+    "total": "Total",
+    "estimatedTotal": "Estimated total",
+    "bookNow": "Book now",
+    "clearAll": "Clear all",
+    "browseTours": "Browse tours",
+    "filters": "Filters",
+    "categories": "Categories",
+    "priceRange": "Price range",
+    "sortBy": "Sort by",
+    "viewAllTours": "All tours",
+    "loadingTours": "Loading tours...",
+    "backToHome": "Back to home",
+    "exploreTours": "Explore tours",
+    "contactUs": "Contact us",
+    "sendMessage": "Send message",
+    "sending": "Sending...",
+    "processing": "Processing...",
+    "gridView": "Grid",
+    "listView": "List"
+  },
+  "sort": {
+    "default": "Default",
+    "priceAsc": "Price: low to high",
+    "priceDesc": "Price: high to low",
+    "durationAsc": "Duration: shortest",
+    "durationDesc": "Duration: longest"
+  },
+  "price": {
+    "all": "All prices",
+    "budget": "Budget (up to $100)",
+    "mid": "Mid-range ($100–$300)",
+    "premium": "Premium ($300–$600)",
+    "luxury": "Luxury ($600+)"
+  },
+  "categories": {
+    "all": "All categories",
+    "issykKul": "Lake Issyk-Kul",
+    "cholponAta": "Cholpon-Ata",
+    "karakol": "Karakol",
+    "jetiOguz": "Jeti-Oguz",
+    "skazkaCanyon": "Skazka Canyon",
+    "alaArcha": "Ala-Archa",
+    "sonKul": "Son-Kul",
+    "grigorievGorge": "Grigoriev Gorge",
+    "semenovGorge": "Semenov Gorge",
+    "buranaTower": "Burana Tower",
+    "tashRabat": "Tash-Rabat",
+    "horseRiding": "Horse riding",
+    "boatTours": "Boat tours",
+    "paragliding": "Paragliding",
+    "hiking": "Hiking",
+    "jeepTours": "Jeep tours",
+    "cultural": "Cultural tours",
+    "photography": "Photography tours",
+    "camping": "Camping"
+  },
+  "destinations": {
+    "issykKul": "Lake Issyk-Kul",
+    "sonKul": "Son-Kul",
+    "alaArcha": "Ala-Archa",
+    "jetiOguz": "Jeti-Oguz",
+    "karakol": "Karakol"
+  },
+  "tours": {
+    "items": {
+      "1": {
+        "title": "Paradise on Lake Issyk-Kul",
+        "description": "Enjoy the crystal-clear waters of the world's second-largest alpine lake. This five-day tour includes beach relaxation, local cuisine tastings, eagle hunting demonstrations, and visits to ancient petroglyphs on the northern shore.",
+        "location": "Issyk-Kul Region",
+        "duration": "5 days",
+        "highlights": [
+          "Second-largest alpine lake in the world",
+          "Ancient petroglyphs in Cholpon-Ata",
+          "Traditional eagle hunting show",
+          "Healing mineral waters",
+          "Tian Shan mountains as a backdrop"
+        ],
+        "tips": [
+          "Best time is June through September",
+          "Bring sunscreen",
+          "Try smoked omul fish",
+          "Book accommodation early in summer"
+        ],
+        "activities": [
+          "Beach swimming",
+          "Boat excursions",
+          "Petroglyph museum",
+          "Cuisine tasting",
+          "Eagle hunting demonstration"
+        ],
+        "includedServices": [
+          "Accommodation",
+          "Breakfast and dinner",
+          "Transportation",
+          "Guide",
+          "Entrance fees"
+        ]
+      },
+      "2": {
+        "title": "Jeti-Oguz Red Rocks Adventure",
+        "description": "Marvel at the Seven Bulls rock formation and the Broken Heart cliff. Hike through green valleys, bathe in hot springs, and stay at a yurt camp.",
+        "location": "Jeti-Oguz, Issyk-Kul",
+        "duration": "3 days",
+        "highlights": [
+          "Seven Bulls rock formation",
+          "Broken Heart viewpoint",
+          "Hot springs",
+          "Red sandstone cliffs",
+          "Yurt camp stay"
+        ],
+        "tips": [
+          "Arrive early in the morning",
+          "Hot springs are best in cooler months",
+          "Wear hiking boots",
+          "Bring warm clothes for the evening"
+        ],
+        "activities": [
+          "Valley hike",
+          "Hot spring bathing",
+          "Horse riding",
+          "Photography",
+          "Yurt accommodation"
+        ],
+        "includedServices": [
+          "Yurt accommodation",
+          "All meals",
+          "Horse riding",
+          "Guide",
+          "Hot spring entrance"
+        ]
+      },
+      "3": {
+        "title": "Skazka Canyon Walk",
+        "description": "Stroll through the magical Skazka Canyon, where wind-carved red and yellow clay formations create a fairy-tale landscape perfect for photography.",
+        "location": "Skazka Canyon, Issyk-Kul",
+        "duration": "1 day",
+        "highlights": [
+          "Clay rock formations",
+          "Red and yellow canyon walls",
+          "Views of Issyk-Kul",
+          "Unique geological landscape",
+          "Excellent photo spot"
+        ],
+        "tips": [
+          "Best light at sunrise and sunset",
+          "Comfortable walking shoes",
+          "Bring water",
+          "Combine with Issyk-Kul beach"
+        ],
+        "activities": [
+          "Canyon walk",
+          "Photo session",
+          "Geological exploration",
+          "Lakeside picnic"
+        ],
+        "includedServices": [
+          "Transportation",
+          "Lunch",
+          "Guide",
+          "Photography tips"
+        ]
+      },
+      "4": {
+        "title": "Grigoriev Gorge Hike",
+        "description": "Trek through one of Kyrgyzstan's most beautiful gorges along the Chon-Ak-Suu River through spruce forests and alpine meadows to nomadic shepherds.",
+        "location": "Grigoriev Gorge, Issyk-Kul",
+        "duration": "2 days",
+        "highlights": [
+          "Trail along Chon-Ak-Suu",
+          "Spruce forests",
+          "Meet local shepherds",
+          "Kumys tasting",
+          "Meadow camping"
+        ],
+        "tips": [
+          "Moderate difficulty trail",
+          "Weather in the gorge changes quickly",
+          "Respect nomads' privacy",
+          "Bring a rain jacket"
+        ],
+        "activities": [
+          "Valley hike",
+          "Forest trekking",
+          "Kumys tasting",
+          "Wildlife watching",
+          "Camping"
+        ],
+        "includedServices": [
+          "Camping equipment",
+          "Meals",
+          "Guide",
+          "Transportation"
+        ]
+      },
+      "5": {
+        "title": "Semenov Alpine Gorge",
+        "description": "Explore Semenov Gorge with its wide green meadows and snow-capped peaks. Visit a traditional felt-making workshop.",
+        "location": "Semenov Gorge, Issyk-Kul",
+        "duration": "2 days",
+        "highlights": [
+          "Wide alpine meadows",
+          "Snow-capped Terskey Ala-Too peaks",
+          "Felt-making workshop",
+          "Picnic spots",
+          "Kyrgyz hospitality"
+        ],
+        "tips": [
+          "Suitable for families",
+          "Workshop is best on weekdays",
+          "Bring a camera",
+          "Try honey and kurut"
+        ],
+        "activities": [
+          "Meadow walk",
+          "Felt workshop",
+          "Riverside picnic",
+          "Photography",
+          "Food tasting"
+        ],
+        "includedServices": [
+          "Guesthouse accommodation",
+          "Breakfast",
+          "Workshop visit",
+          "Guide"
+        ]
+      },
+      "6": {
+        "title": "Nomadic Life at Son-Kul",
+        "description": "Journey to the sacred Son-Kul Lake at 3,016 meters. Live with nomads in yurts, milk mares, cook beshbarmak, and stargaze under the night sky.",
+        "location": "Son-Kul Lake, Naryn",
+        "duration": "4 days",
+        "highlights": [
+          "High-altitude lake at 3,016 m",
+          "Authentic yurt stay",
+          "Nomadic lifestyle immersion",
+          "Beshbarmak cooking",
+          "Starry night sky"
+        ],
+        "tips": [
+          "Bring very warm clothing",
+          "Altitude may cause discomfort",
+          "Best time is June–September",
+          "No electricity at the lake"
+        ],
+        "activities": [
+          "Yurt living",
+          "Mare milking",
+          "Beshbarmak cooking",
+          "Horse trek",
+          "Stargazing"
+        ],
+        "includedServices": [
+          "Yurt accommodation",
+          "All meals",
+          "Horse trek",
+          "Cultural program",
+          "Guide"
+        ]
+      },
+      "7": {
+        "title": "Ala-Archa National Park Hike",
+        "description": "Discover alpine beauty just 40 km from Bishkek. Hike to the Ak-Sai Glacier, spot ibex and marmots, and enjoy panoramic views of the Tian Shan.",
+        "location": "Ala-Archa, Chuy Region",
+        "duration": "1 day",
+        "highlights": [
+          "Only 40 km from Bishkek",
+          "Ak-Sai Glacier viewpoint",
+          "Wildlife watching",
+          "Pristine Tian Shan nature",
+          "Marked trails"
+        ],
+        "tips": [
+          "Leave early in the morning",
+          "Park entrance fee required",
+          "Bring warm clothing",
+          "Crowded on weekends"
+        ],
+        "activities": [
+          "Glacier hike",
+          "Wildlife watching",
+          "Mountain photography",
+          "Nature walk"
+        ],
+        "includedServices": [
+          "Transportation",
+          "Park entrance",
+          "Lunch",
+          "Professional guide"
+        ]
+      },
+      "8": {
+        "title": "Tian Shan Horse Expedition",
+        "description": "A multi-day horseback journey through mountain passes and jailoos along ancient Silk Road trails for experienced riders.",
+        "location": "Naryn Region",
+        "duration": "6 days",
+        "highlights": [
+          "Multi-day horse expedition",
+          "Silk Road trails",
+          "Remote jailoos",
+          "Mountain pass crossings",
+          "Experienced horse guides"
+        ],
+        "tips": [
+          "Riding skills required",
+          "Wear long pants and closed shoes",
+          "Saddle soreness in first days is normal",
+          "Pack light luggage"
+        ],
+        "activities": [
+          "Horse trek",
+          "Pass crossings",
+          "Jailoo camping",
+          "Nomadic culture experience",
+          "Silk Road trails"
+        ],
+        "includedServices": [
+          "Horse and equipment",
+          "Yurt camps",
+          "All meals",
+          "Experienced guide",
+          "First aid"
+        ]
+      },
+      "9": {
+        "title": "Sunset Cruise on Issyk-Kul",
+        "description": "Sail across turquoise Issyk-Kul on a private boat. Watch the sunset paint the mountains gold and swim in the healing waters.",
+        "location": "Cholpon-Ata, Issyk-Kul",
+        "duration": "6 hours",
+        "highlights": [
+          "Private boat on Issyk-Kul",
+          "Golden sunset over mountains",
+          "Swimming in mineral waters",
+          "Fresh fish barbecue",
+          "Lake panorama"
+        ],
+        "tips": [
+          "Bring swimsuit and towel",
+          "Sunset time varies by season",
+          "Motion sickness tablets if needed",
+          "Camera is a must"
+        ],
+        "activities": [
+          "Boat sailing",
+          "Sunset watching",
+          "Lake swimming",
+          "Onboard barbecue",
+          "Photography"
+        ],
+        "includedServices": [
+          "Boat rental",
+          "Barbecue dinner",
+          "Swimming gear",
+          "Captain and crew"
+        ]
+      },
+      "10": {
+        "title": "Paragliding Flight in Cholpon-Ata",
+        "description": "Soar above Issyk-Kul with certified instructors. Tandem flight with panoramic views from 1,500 meters altitude.",
+        "location": "Cholpon-Ata, Issyk-Kul",
+        "duration": "5 hours",
+        "highlights": [
+          "Tandem flight",
+          "Views from 1,500 m",
+          "Certified pilots",
+          "Photo and video package",
+          "Issyk-Kul panorama"
+        ],
+        "tips": [
+          "Weather dependent — rescheduling possible",
+          "Comfortable clothes and sneakers",
+          "Not recommended for heart conditions",
+          "Best conditions in the morning"
+        ],
+        "activities": [
+          "Tandem flight",
+          "Aerial photography",
+          "Pre-flight briefing",
+          "Certificate presentation"
+        ],
+        "includedServices": [
+          "Tandem flight",
+          "Safety equipment",
+          "Insurance",
+          "Photo package",
+          "Transportation"
+        ]
+      },
+      "11": {
+        "title": "Trek to Lenin Peak Base Camp",
+        "description": "High-altitude trek to Lenin Peak base camp (7,134 m). Cross glaciers and alpine deserts in the Pamir-Alay range with mountaineering guides.",
+        "location": "Osh Region",
+        "duration": "10 days",
+        "highlights": [
+          "Lenin Peak base camp (4,400 m)",
+          "Pamir-Alay glaciers",
+          "High-altitude desert",
+          "Professional mountaineering guides",
+          "One of Central Asia's highest peaks"
+        ],
+        "tips": [
+          "Excellent physical fitness required",
+          "Acclimatization days included",
+          "Know about altitude sickness",
+          "Trekking experience recommended"
+        ],
+        "activities": [
+          "High-altitude trekking",
+          "Glacier crossing",
+          "Base camp exploration",
+          "Mountaineering training",
+          "Alpine photography"
+        ],
+        "includedServices": [
+          "Camping equipment",
+          "All meals",
+          "Porter services",
+          "Mountaineering guide",
+          "Permits"
+        ]
+      },
+      "12": {
+        "title": "Off-Road Jeep Safari",
+        "description": "Drive mountain roads in a 4x4 through remote valleys. Cross rivers, climb to viewpoints, and discover waterfalls.",
+        "location": "Son-Kul — Naryn",
+        "duration": "3 days",
+        "highlights": [
+          "4x4 off-road adventure",
+          "Remote mountain valleys",
+          "River crossings",
+          "Panoramic viewpoints",
+          "Waterfalls and burial mounds"
+        ],
+        "tips": [
+          "Not suitable if prone to motion sickness",
+          "Dusty roads — bring a scarf",
+          "Secure your camera",
+          "Flexible route depending on road conditions"
+        ],
+        "activities": [
+          "Off-road driving",
+          "River crossing",
+          "Viewpoint photography",
+          "Remote village visits",
+          "Waterfall hunting"
+        ],
+        "includedServices": [
+          "4x4 vehicle",
+          "Driver-guide",
+          "Accommodation",
+          "Meals",
+          "Fuel"
+        ]
+      },
+      "13": {
+        "title": "Burana Tower & Silk Road Heritage",
+        "description": "Visit the 11th-century Burana Tower minaret, ruins of the ancient city of Balasagun, and the field of stone balbals — unique Turkic grave markers on the Silk Road.",
+        "location": "Tokmok, Chuy Region",
+        "duration": "Half day",
+        "highlights": [
+          "11th-century Burana minaret",
+          "Balasagun ruins",
+          "Turkic balbals",
+          "Silk Road archaeological site",
+          "Chuy Valley panorama"
+        ],
+        "tips": [
+          "Easy walk for all ages",
+          "Small on-site museum",
+          "Combine with Bishkek city tour",
+          "Best in spring and autumn"
+        ],
+        "activities": [
+          "Tower climb",
+          "Excavation tour",
+          "Balbal field",
+          "Museum visit",
+          "Photography"
+        ],
+        "includedServices": [
+          "Transportation",
+          "Entrance fees",
+          "Guide",
+          "Museum access"
+        ]
+      },
+      "14": {
+        "title": "Journey to Tash-Rabat Caravanserai",
+        "description": "Travel to the 15th-century stone Tash-Rabat caravanserai — a Silk Road inn at 3,200 m in the At-Bashi range.",
+        "location": "Naryn Region",
+        "duration": "2 days",
+        "highlights": [
+          "15th-century stone caravanserai",
+          "Caravan inn on the Silk Road",
+          "Altitude of 3,200 m",
+          "At-Bashi range",
+          "Wild Naryn nature"
+        ],
+        "tips": [
+          "Rough road — 4x4 required",
+          "Cold at night even in summer",
+          "No shops — bring supplies",
+          "Stunning starry sky"
+        ],
+        "activities": [
+          "Caravanserai exploration",
+          "Silk Road history",
+          "Mountain valley hike",
+          "Yurt overnight",
+          "Stargazing"
+        ],
+        "includedServices": [
+          "4x4 transportation",
+          "Yurt accommodation",
+          "All meals",
+          "Guide",
+          "Entrance fees"
+        ]
+      },
+      "15": {
+        "title": "Karakol City & Food Tour",
+        "description": "Discover Karakol's unique Dungan and Uyghur cuisine. Visit ashlyan-fu masters, the Orthodox cathedral, Dungan mosque, and savor Central Asian flavors.",
+        "location": "Karakol, Issyk-Kul",
+        "duration": "7 hours",
+        "highlights": [
+          "Famous ashlyan-fu soup",
+          "Dungan mosque architecture",
+          "Holy Trinity Cathedral",
+          "Livestock market (Sundays)",
+          "Multicultural cuisine"
+        ],
+        "tips": [
+          "Market is best Sunday morning",
+          "Ashlyan-fu is best at local canteens",
+          "Try kurut and honey",
+          "Comfortable walking shoes"
+        ],
+        "activities": [
+          "Food tour",
+          "Walking tour",
+          "Mosque and cathedral visit",
+          "Local market",
+          "Restaurant lunch"
+        ],
+        "includedServices": [
+          "Tastings",
+          "Walking tour",
+          "Restaurant lunch",
+          "Local guide"
+        ]
+      },
+      "16": {
+        "title": "Cholpon-Ata Resort & Petroglyphs",
+        "description": "Discover the resort town of Cholpon-Ata, the open-air petroglyph museum with over 2,000 Bronze Age rock carvings, and the Rukh Ordo cultural center.",
+        "location": "Cholpon-Ata, Issyk-Kul",
+        "duration": "1 day",
+        "highlights": [
+          "Over 2,000 Bronze Age petroglyphs",
+          "Rukh Ordo cultural center",
+          "Northern shore beaches",
+          "Resort atmosphere",
+          "Open-air museum"
+        ],
+        "tips": [
+          "Petroglyphs are best in the morning",
+          "Rukh Ordo has chapels of different religions",
+          "Beach season is June–August",
+          "Fish restaurants recommended"
+        ],
+        "activities": [
+          "Petroglyph tour",
+          "Rukh Ordo visit",
+          "Beach relaxation",
+          "Resort walk",
+          "Local cuisine"
+        ],
+        "includedServices": [
+          "Transportation",
+          "Museum entrance",
+          "Guide",
+          "Lunch"
+        ]
+      },
+      "17": {
+        "title": "Nomadic Culture Immersion",
+        "description": "Half-day immersion in nomadic culture near Bishkek. Learn to assemble a yurt, listen to komuz music, try kumys and beshbarmak with a local family.",
+        "location": "Chuy Valley, near Bishkek",
+        "duration": "Half day",
+        "highlights": [
+          "Yurt assembly demonstration",
+          "Traditional komuz music",
+          "Kumys and beshbarmak tasting",
+          "Felt-making workshop",
+          "Local family hospitality"
+        ],
+        "tips": [
+          "Great introduction to culture",
+          "Suitable for all ages",
+          "Vegetarian options on request",
+          "Photos with permission"
+        ],
+        "activities": [
+          "Yurt workshop",
+          "Komuz performance",
+          "Food tasting",
+          "Felt demonstration",
+          "Cultural conversation"
+        ],
+        "includedServices": [
+          "Transportation",
+          "Cultural program",
+          "Traditional lunch",
+          "Guide",
+          "Workshop"
+        ]
+      },
+      "18": {
+        "title": "Kyrgyzstan Photography Expedition",
+        "description": "Two-day photo tour to Jeti-Oguz, Skazka Canyon, and Issyk-Kul with a professional guide. Shoot landscapes at golden hour and learn composition.",
+        "location": "Issyk-Kul Region",
+        "duration": "2 days",
+        "highlights": [
+          "Sunrise shoot at Jeti-Oguz",
+          "Unique Skazka formations",
+          "Issyk-Kul sunset",
+          "Professional photo guide",
+          "Post-processing workshop"
+        ],
+        "tips": [
+          "Bring a DSLR or mirrorless camera",
+          "Wide-angle and telephoto lenses recommended",
+          "Tripod is essential",
+          "Spare batteries — cold drains them fast"
+        ],
+        "activities": [
+          "Sunrise photography",
+          "Canyon landscapes",
+          "Lakeside sunset",
+          "Composition masterclass",
+          "Photo editing session"
+        ],
+        "includedServices": [
+          "Photo guide",
+          "Transportation",
+          "Accommodation",
+          "Meals",
+          "Editing workshop"
+        ]
+      },
+      "19": {
+        "title": "Wilderness Camping Adventure",
+        "description": "Three-day mountain camping. Set up camp by alpine rivers, cook over a campfire, and sleep under the stars in pristine Tian Shan wilderness.",
+        "location": "Grigoriev Gorge, Issyk-Kul",
+        "duration": "3 days",
+        "highlights": [
+          "Mountain wilderness camping",
+          "Campfire cooking",
+          "Alpine river camps",
+          "Starry night sky",
+          "Pristine Tian Shan nature"
+        ],
+        "tips": [
+          "All equipment provided",
+          "No showers — part of the adventure",
+          "Warm sleeping bag essential",
+          "Leave no trace principles"
+        ],
+        "activities": [
+          "Camp setup and breakdown",
+          "Campfire cooking",
+          "Fishing",
+          "Stargazing",
+          "Nature hikes"
+        ],
+        "includedServices": [
+          "Camping equipment",
+          "All meals",
+          "Guide",
+          "Transportation",
+          "Fishing gear"
+        ]
+      },
+      "20": {
+        "title": "Beginner Horse Riding",
+        "description": "Perfect introduction to nomadic culture for beginners. Learn basic riding, visit a jailoo, and enjoy lunch in a yurt.",
+        "location": "Chuy Valley",
+        "duration": "6 hours",
+        "highlights": [
+          "Gentle horses for beginners",
+          "Riding lesson",
+          "Jailoo visit",
+          "Yurt lunch",
+          "No experience required"
+        ],
+        "tips": [
+          "Long pants and closed shoes",
+          "Helmets provided",
+          "Start with 1–2 hours",
+          "Children from age 8"
+        ],
+        "activities": [
+          "Riding lesson",
+          "Guided horse ride",
+          "Jailoo visit",
+          "Yurt lunch",
+          "Horse care introduction"
+        ],
+        "includedServices": [
+          "Horse rental",
+          "Riding lesson",
+          "Lunch",
+          "Guide",
+          "Protective gear"
+        ]
+      },
+      "21": {
+        "title": "Multi-Day Terskey Ala-Too Trek",
+        "description": "Trek along the Terskey Ala-Too ridge on the southern shore of Issyk-Kul. Cross passes, camp by alpine lakes, and descend through walnut forests to Karakol.",
+        "location": "Karakol District",
+        "duration": "5 days",
+        "highlights": [
+          "Terskey Ala-Too ridge",
+          "Mountain pass crossings",
+          "Alpine lake camps",
+          "Descent through walnut forests",
+          "Arrival in Karakol"
+        ],
+        "tips": [
+          "Good physical fitness required",
+          "Waterproof gear essential",
+          "Walnut forests best in autumn",
+          "Porter services available"
+        ],
+        "activities": [
+          "Multi-day mountain trek",
+          "Pass crossing",
+          "Lake camping",
+          "Forest hike",
+          "Arrival in Karakol"
+        ],
+        "includedServices": [
+          "Camping equipment",
+          "All meals",
+          "Porter",
+          "Experienced guide",
+          "Permits"
+        ]
+      },
+      "22": {
+        "title": "Pamir Highway Jeep Adventure",
+        "description": "Epic 8-day journey along the legendary Pamir Highway through southern Kyrgyzstan. Cross high mountain passes and see landscapes rivaling the Himalayas.",
+        "location": "Osh — Tajikistan border",
+        "duration": "8 days",
+        "highlights": [
+          "Legendary Pamir Highway",
+          "High mountain passes",
+          "Remote southern Kyrgyzstan",
+          "Himalayan-scale landscapes",
+          "Cross-border tour option"
+        ],
+        "tips": [
+          "Border permits arranged by operator",
+          "Acclimatization included",
+          "Very remote — limited connectivity",
+          "Best time is June–September"
+        ],
+        "activities": [
+          "Pamir Highway drive",
+          "Pass crossings",
+          "Remote village visits",
+          "High-altitude photography",
+          "Border region exploration"
+        ],
+        "includedServices": [
+          "4x4 vehicle",
+          "Driver-guide",
+          "Hotels and guesthouses",
+          "All meals",
+          "Border permits"
+        ]
+      }
+    }
+  },
+  "features": {
+    "subtitle": "Why us",
+    "title": "Your trusted travel partner",
+    "description": "We combine local expertise with premium service to deliver unforgettable experiences across Kyrgyzstan.",
+    "items": [
+      {
+        "title": "Local expert guides",
+        "description": "Our guides were born and raised in Kyrgyzstan and know the mountains, culture, and hidden gems of the country inside out."
+      },
+      {
+        "title": "Authentic experiences",
+        "description": "Stay in real yurt camps, dine with nomadic families, and take part in centuries-old traditions."
+      },
+      {
+        "title": "Safety first",
+        "description": "All tours include insurance, first-aid trained guides, and well-maintained equipment for mountain adventures."
+      },
+      {
+        "title": "Flexible itineraries",
+        "description": "Customize any tour to match your interests, fitness level, and schedule with our travel planners."
+      }
+    ]
+  },
+  "statistics": {
+    "items": [
+      {
+        "value": "15+",
+        "label": "Years of experience"
+      },
+      {
+        "value": "5000+",
+        "label": "Happy travelers"
+      },
+      {
+        "value": "22+",
+        "label": "Unique tours"
+      },
+      {
+        "value": "4.9",
+        "label": "Average rating"
+      }
+    ]
+  },
+  "testimonials": {
+    "subtitle": "Reviews",
+    "title": "What our travelers say",
+    "description": "Real stories from travelers who discovered Kyrgyzstan with us.",
+    "items": [
+      {
+        "name": "Sarah Mitchell",
+        "country": "United Kingdom",
+        "text": "The Son-Kul tour was absolutely magical. A night in a yurt under the starry sky and dinner with nomadic families — an unforgettable experience."
+      },
+      {
+        "name": "Hans Weber",
+        "country": "Germany",
+        "text": "Ala-Archa National Park exceeded all expectations. The guide knew every trail, and the glacier view was breathtaking. Highly recommend Paradise Travel!"
+      },
+      {
+        "name": "Yuki Tanaka",
+        "country": "Japan",
+        "text": "The horse expedition through Naryn was the highlight of our Central Asia trip. Professional guides and authentic nomadic culture."
+      },
+      {
+        "name": "Elena Petrova",
+        "country": "Russia",
+        "text": "Issyk-Kul in summer is paradise. Crystal-clear water, fresh fish, and the petroglyphs in Cholpon-Ata are mesmerizing. Paradise Travel organized everything perfectly."
+      }
+    ]
+  },
+  "faq": {
+    "subtitle": "FAQ",
+    "title": "Frequently asked questions",
+    "description": "Everything you need to know before your Kyrgyzstan adventure.",
+    "items": [
+      {
+        "question": "Do I need a visa to visit Kyrgyzstan?",
+        "answer": "Citizens of many countries can enter Kyrgyzstan visa-free for up to 60 days, including the EU, USA, Canada, and most CIS countries. Check current requirements before your trip."
+      },
+      {
+        "question": "When is the best time to visit?",
+        "answer": "June–September is ideal for most tours: warm weather, accessible passes, and scenic jailoos. Winter offers skiing in Karakol and snowshoeing in Ala-Archa."
+      },
+      {
+        "question": "What should I pack for a mountain tour?",
+        "answer": "Layered clothing, a waterproof jacket, hiking boots, sun protection, and a water bottle. We provide camping equipment and horses."
+      },
+      {
+        "question": "Are tours suitable for families with children?",
+        "answer": "Many day tours — Skazka, Ala-Archa, Burana — are family-friendly. Multi-day treks are recommended from age 12. Contact us for family itineraries."
+      },
+      {
+        "question": "How do I book and pay for a tour?",
+        "answer": "Book on our website or contact us. We accept bank transfer and cash on arrival. A 30% deposit secures your booking, with the balance due before the tour starts."
+      },
+      {
+        "question": "What currency is used in Kyrgyzstan?",
+        "answer": "The local currency is the Kyrgyz som (KGS). US dollars and euros can be exchanged at banks and exchange offices in Bishkek and major cities. ATMs are widely available."
+      }
+    ]
+  },
+  "footer": {
+    "description": "Your gateway to authentic Central Asian adventures. Discover pristine lakes, majestic mountains, and nomadic culture with Paradise Travel Kyrgyzstan.",
+    "quickLinks": "Quick links",
+    "popularTours": "Popular tours",
+    "contactTitle": "Contact us",
+    "address": "Bishkek, Kyrgyzstan",
+    "phone": "+996 XXX XXX XXX",
+    "email": "info@paradisetravel.kg",
+    "copyright": "All rights reserved.",
+    "privacy": "Privacy policy",
+    "terms": "Terms of use",
+    "tourLinks": {
+      "issykKul": "Lake Issyk-Kul",
+      "sonKul": "Son-Kul nomadic",
+      "alaArcha": "Ala-Archa hike",
+      "horseRiding": "Horse riding"
+    }
+  },
+  "social": {
+    "followUs": "Follow us",
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "tiktok": "TikTok",
+    "youtube": "YouTube"
+  },
+  "newsletter": {
+    "title": "Get inspired with us",
+    "description": "Subscribe for travel tips, seasonal offers, and stories from the mountains of Kyrgyzstan.",
+    "placeholder": "Your email",
+    "button": "Subscribe",
+    "success": "Thank you for subscribing!",
+    "privacy": "We respect your privacy. Unsubscribe anytime."
+  },
+  "forms": {
+    "contact": {
+      "title": "Write to us",
+      "name": "Full name",
+      "email": "Email",
+      "phone": "Phone number",
+      "message": "Message",
+      "namePlaceholder": "Your full name",
+      "emailPlaceholder": "you@example.com",
+      "phonePlaceholder": "+996 XXX XXX XXX",
+      "messagePlaceholder": "Tell us about your ideal Kyrgyzstan adventure...",
+      "submit": "Send message",
+      "sending": "Sending...",
+      "successTitle": "Message sent!",
+      "successText": "Thank you for reaching out. We will respond within 24 hours.",
+      "sendAnother": "Send another message"
+    },
+    "booking": {
+      "name": "Full name",
+      "email": "Email",
+      "phone": "Phone",
+      "date": "Date",
+      "guests": "Guests",
+      "specialRequests": "Special requests",
+      "namePlaceholder": "John Smith",
+      "emailPlaceholder": "john@example.com",
+      "phonePlaceholder": "+996 XXX XXX XXX",
+      "requestsPlaceholder": "Dietary requirements, special needs...",
+      "submit": "Book now",
+      "processing": "Processing...",
+      "successTitle": "Booking request sent!",
+      "successText": "We will confirm your booking within 24 hours."
+    }
+  },
+  "errors": {
+    "loadTours": "Failed to load tours",
+    "contactFailed": "Failed to send message. Please try again.",
+    "bookingFailed": "Booking failed. Please try again.",
+    "tourNotFound": "Tour not found"
+  },
+  "validation": {
+    "nameRequired": "Name is required",
+    "nameMinLength": "Name must be at least 2 characters",
+    "emailRequired": "Email is required",
+    "emailInvalid": "Please enter a valid email",
+    "phoneRequired": "Phone number is required",
+    "phoneInvalid": "Please enter a valid phone number",
+    "messageRequired": "Message is required",
+    "messageMinLength": "Message must be at least 10 characters",
+    "dateRequired": "Please select a date",
+    "dateFuture": "Date must be in the future",
+    "guestsRequired": "Minimum 1 guest"
+  },
+  "pages": {
+    "home": {
+      "popularSubtitle": "Popular tours",
+      "popularTitle": "Top adventures",
+      "popularDescription": "Handpicked experiences loved by travelers from around the world.",
+      "ctaTitle": "Ready for adventure?",
+      "ctaDescription": "Join thousands of travelers who have discovered the breathtaking beauty of Kyrgyzstan.",
+      "mapSubtitle": "Destinations",
+      "mapTitle": "Explore our regions",
+      "mapDescription": "Kyrgyzstan offers diverse landscapes — from alpine lakes to high mountain passes."
+    },
+    "tours": {
+      "breadcrumb": "Tours",
+      "subtitle": "All tours",
+      "title": "Find your perfect adventure",
+      "description": "Browse our collection of tours across Kyrgyzstan's most scenic destinations."
+    },
+    "favorites": {
+      "breadcrumb": "Favorites",
+      "subtitle": "Your collection",
+      "title": "Saved tours",
+      "description": "Tours you've saved for quick access.",
+      "emptyTitle": "No favorites yet",
+      "emptyText": "Start exploring tours and save the ones you like."
+    },
+    "about": {
+      "breadcrumb": "About",
+      "heroTitle": "About Kyrgyzstan",
+      "heroDescription": "The jewel of Central Asia — a land of pristine lakes, majestic peaks, and ancient nomadic traditions.",
+      "storySubtitle": "Our story",
+      "storyTitle": "Gateway to Central Asia",
+      "storyP1": "Kyrgyzstan is a mountainous country in the heart of Asia, bordered by Kazakhstan, Uzbekistan, Tajikistan, and China. Over 90% of its territory lies above 1,500 meters.",
+      "storyP2": "From the turquoise shores of Issyk-Kul — the world's second-largest alpine lake — to the remote jailoos of Son-Kul where nomads live in yurts, every corner holds a story.",
+      "storyP3": "Paradise Travel Kyrgyzstan connects travelers with authentic local experiences through passionate guides who know the mountains, culture, and traditions.",
+      "cultureSubtitle": "Culture & heritage",
+      "cultureTitle": "Rich nomadic traditions",
+      "cultureDescription": "Kyrgyz culture is deeply rooted in nomadic heritage: music, crafts, cuisine, and the yurt way of life.",
+      "cultureItems": [
+        {
+          "title": "Yurt life",
+          "text": "The traditional felt dwelling remains central to Kyrgyz identity at jailoos and festivals."
+        },
+        {
+          "title": "Eagle hunting",
+          "text": "The ancient art of hunting with golden eagles — a UNESCO-recognized tradition passed down through generations."
+        },
+        {
+          "title": "Silk Road heritage",
+          "text": "Kyrgyzstan stood at the crossroads of the Great Silk Road — from Tash-Rabat to Burana Tower."
+        }
+      ]
+    },
+    "contact": {
+      "breadcrumb": "Contact",
+      "subtitle": "Get in touch",
+      "title": "We'd love to hear from you",
+      "description": "Questions about tours? Planning a custom itinerary? Our team will respond within 24 hours.",
+      "visitUs": "Our address",
+      "callUs": "Call us",
+      "emailUs": "Email us",
+      "workingHours": "Working hours",
+      "hours": "Mon - Sat: 9:00 AM - 6:00 PM"
+    },
+    "notFound": {
+      "title": "Page not found",
+      "description": "Looks like this page wandered off the mountain trail. Let's get you back on track."
+    }
+  },
+  "seo": {
+    "default": {
+      "title": "Paradise Travel Kyrgyzstan | Tours & Adventures",
+      "description": "Discover Kyrgyzstan with Paradise Travel — Issyk-Kul, Son-Kul, Ala-Archa, horse riding, trekking, and cultural tours."
+    },
+    "home": {
+      "title": "Paradise Travel Kyrgyzstan | Discover Central Asia",
+      "description": "Book authentic Kyrgyzstan tours — lakes, mountains, yurts, and nomadic culture with Paradise Travel."
+    },
+    "tours": {
+      "title": "All Tours | Paradise Travel Kyrgyzstan",
+      "description": "Over 22 tours across Issyk-Kul, Son-Kul, Ala-Archa, Jeti-Oguz, and more destinations."
+    },
+    "favorites": {
+      "title": "Favorite Tours | Paradise Travel Kyrgyzstan",
+      "description": "Your saved Kyrgyzstan tours."
+    },
+    "about": {
+      "title": "About Kyrgyzstan | Paradise Travel",
+      "description": "Learn about Kyrgyzstan — geography, nomadic culture, Issyk-Kul, and why it's the jewel of Central Asia."
+    },
+    "contact": {
+      "title": "Contact | Paradise Travel Kyrgyzstan",
+      "description": "Contact Paradise Travel in Bishkek — info@paradisetravel.kg. Plan your trip today."
+    },
+    "notFound": {
+      "title": "Page Not Found | Paradise Travel Kyrgyzstan",
+      "description": "The requested page does not exist."
+    },
+    "tourDetails": {
+      "title": "{{tour}} | Paradise Travel Kyrgyzstan",
+      "description": "Book {{tour}} with Paradise Travel Kyrgyzstan."
+    }
+  }
+}
